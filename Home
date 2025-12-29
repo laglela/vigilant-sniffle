@@ -43,32 +43,32 @@
   <h2>Our Services</h2>
   <div class="grid">
     <div class="card">
-      <div class="img">Marketing Localization Image</div>
+      <img class="img" src="assets/images/MarketingLocalization.png" alt="Marketing localization illustration" />
       <h3>Marketing Localization</h3>
       <p>We localize marketing content to feel native, persuasive, and culturally relevant in Baltic and Nordic markets. From websites to global campaigns, we help brands connect and convert.</p>
     </div>
     <div class="card">
-      <div class="img">Transcreation Image</div>
+      <img class="img" src="assets/images/Transcreation.png" alt="Transcreation illustration" />
       <h3>Transcreation</h3>
       <p>Our transcreation services go beyond translation. We creatively adapt messaging, tone, and emotional impact to match local expectations while protecting brand identity.</p>
     </div>
     <div class="card">
-      <div class="img">Software Localization Image</div>
+      <img class="img" src="assets/images/SoftwareLocalization.png" alt="Software localization illustration" />
       <h3>Software Localization</h3>
       <p>Complete localization for web, mobile, and SaaS products. We ensure your software is intuitive, consistent, and fully usable across languages and regions.</p>
     </div>
     <div class="card">
-      <div class="img">Technical Content Image</div>
+      <img class="img" src="assets/images/TechnicalProduct.png" alt="Technical localization illustration" />
       <h3>Technical & Product Content</h3>
       <p>Accurate localization of documentation, help centers, release notes, and product content, handled by specialists familiar with complex terminology.</p>
     </div>
     <div class="card">
-      <div class="img">QA Testing Image</div>
+      <img class="img" src="assets/images/QATesting.png" alt="Localization QA testing illustration" />
       <h3>Multilingual QA & Testing</h3>
       <p>We perform linguistic and functional QA to ensure quality, accuracy, and consistency across all localized assets.</p>
     </div>
     <div class="card">
-      <div class="img">Consulting Image</div>
+      <img class="img" src="assets/images/LocalizationConsulting.png" alt="Localization consulting illustration" />
       <h3>Localization Consulting</h3>
       <p>Strategic consulting to help companies enter Baltic and Nordic markets efficiently with scalable localization workflows.</p>
     </div>
@@ -78,13 +78,13 @@
 <section id="about">
   <h2>About Us</h2>
   <p>
-    Localization Master is a diverse team of marketing and language specialists from across Europe. We combine linguistic expertise with real-world marketing and technology experience.
+    Localization Master is a diverse team of marketing and language specialists from across Northern Europe. We combine linguistic expertise with real-world marketing and technology experience.
   </p>
   <p>
-    Our team members have worked in e-commerce, technology, mobile apps, healthcare, fintech, sports, fashion, and other fast-moving industries. This allows us to localize content not only accurately, but strategically.
+    Our team members have worked in e-commerce, software, consulmer technology, mobile apps, healthcare, fintech, sports, fashion, and other fast-moving industries. This allows us to localize content not only accurately, but strategically.
   </p>
   <p>
-    All of our experts are native speakers working in their own local markets. With years of experience in translation, localization, marketing, and e-commerce, we are dedicated to delivering measurable results for our clients.
+    All of our experts are native speakers working in their own local markets. With years of experience in translation, localization, marketing, and e-commerce, we are dedicated to delivering measurable results for our clients. We provide personalized approach to meet requirements of our clients.
   </p>
 </section>
 
